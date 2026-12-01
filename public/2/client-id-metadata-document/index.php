@@ -260,7 +260,7 @@ require('../../../includes/_header.php');
       <li><a href="https://github.com/bluesky-social/atproto/blob/main/packages/oauth/oauth-client-expo/README.md">@atproto/oauth-client-expo</a></li>
       <li><a href="https://github.com/bluesky-social/atproto/blob/main/packages/oauth/oauth-client-node/README.md">@atproto/oauth-client-node</a></li>
       <li><a href="https://github.com/bluesky-social/atproto/blob/main/packages/oauth/oauth-provider/src/metadata/build-metadata.ts">@atproto/oauth-provider</a></li>
-      <li><a href="https://github.com/Abblix/Oidc.Server">Abblix OIDC Server</a></li>
+      <li><a href="https://github.com/Abblix/Oidc.Server#client-id-metadata-documents">Abblix OIDC Server</a></li>
       <li><a href="https://attesto-phoenix.hexdocs.pm/AttestoPhoenix.ClientIdMetadata.html">Attesto</a></li>
       <li><a href="https://better-auth.com/docs/plugins/cimd">Better Auth</a></li>
       <li><a href="https://github.com/cboxdk/laravel-id/releases/tag/v1.22.0">Cbox ID</a></li>
