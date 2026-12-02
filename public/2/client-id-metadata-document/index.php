@@ -57,6 +57,7 @@ require('../../../includes/_header.php');
       <li><a href="https://stalw.art/docs/auth/oauth/client-metadata-documents/">Stalwart</a></li>
       <li><a href="https://docs.strata.io/reference/orchestrator/experimental/client-id-metadata-documents">Strata</a></li>
       <li><a href="https://stytch.com/docs/connected-apps/oauth-learn-more/client-types">Stytch</a></li>
+      <li><a href="https://www.synology.com/en-us/releaseNote/OAuthService">Synology</a></li>
       <li><a href="https://github.com/stacklok/toolhive/releases/tag/v0.27.0">ToolHive</a></li>
       <li><a href="https://workos.com/docs/authkit/mcp#enabling-client-id-metadata-document-cimd">WorkOS</a></li>
       <li><a href="https://wso2.com/identity-platform/docs/guides/agentic-ai/mcp/register-mcp-client-app/">WSO2 Asgardeo</a></li>
