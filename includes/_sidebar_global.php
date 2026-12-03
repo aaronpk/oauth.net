@@ -112,6 +112,7 @@ $uri = $_SERVER['REQUEST_URI'];
   <a href="/articles/" class="sidebar-link<?= nav_active('/articles') ?>">Articles</a>
   <a href="/videos/" class="sidebar-link<?= nav_active('/videos') ?>">Videos</a>
   <a href="/books/" class="sidebar-link<?= nav_active('/books') ?>">Books</a>
+  <a href="/games/" class="sidebar-link<?= nav_active('/games') ?>">Games</a>
   <a href="https://events.oauth.net/" class="sidebar-link">Events</a>
 
   <span class="sidebar-divider">About</span>

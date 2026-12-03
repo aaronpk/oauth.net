@@ -16,6 +16,7 @@ https://oauth.net/documentation/
 https://oauth.net/events/
 https://oauth.net/fapi/
 https://oauth.net/faq/
+https://oauth.net/games/
 https://oauth.net/getting-started/
 https://oauth.net/gnap/
 https://oauth.net/http-signatures/

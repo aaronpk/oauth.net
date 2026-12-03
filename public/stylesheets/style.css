@@ -660,6 +660,16 @@ footer .source a {
   }
 }
 
+/* The games page: two columns, one on a phone. */
+.games-grid {
+  margin-bottom: 1.5rem;
+}
+@media(max-width: 600px) {
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Kept off .grid itself, which is shared by /security/
    and /2/client-id-metadata-document/. Was the Bootstrap `mb-4` utility. */
 .security-grid {
