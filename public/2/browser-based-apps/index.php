@@ -34,6 +34,7 @@ require('../../../includes/_header.php');
     <li><a href="https://www.oauth.com/oauth2-servers/single-page-apps/">Single-Page Apps</a> (oauth.com)</li>
     <li><a href="https://aaronparecki.com/oauth-2-simplified/#single-page-apps">Single-Page Apps</a> (aaronparecki.com)</li>
     <li><a href="https://medium.com/@torsten_lodderstedt/why-you-should-stop-using-the-oauth-implicit-grant-2436ced1c926">Why you should stop using the OAuth implicit grant</a> (Torsten Lodderstedt)</li>
+    <li><a href="https://frontendatlas.com/javascript/trivia/js-spa-oauth-token-storage">Where should a single-page app keep its OAuth tokens?</a> (FrontendAtlas)</li>
   </ul>
 
 </div>
