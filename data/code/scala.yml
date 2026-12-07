@@ -3,4 +3,6 @@ name: Scala
 client_libraries:
 - <a href="https://silhouette.readme.io/">Silhouette</a>
 - <a href="https://ocadotechnology.github.io/sttp-oauth2">sttp-oauth2</a>
+- '<a href="https://oss.sendline.now/oauth4s/">oauth4s</a>: OAuth 2.0 / 2.1 and OpenID Connect
+  client for Scala 3, with PKCE by default and Google, Microsoft, Apple and five more providers'
 ...
