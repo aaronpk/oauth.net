@@ -11,6 +11,10 @@ client_libraries:
 - <a href="https://github.com/authts/oidc-client-ts">oidc-client-ts</a>. Library to
   provide OpenID Connect and OAuth2 protocol support for client-side, browser-based
   JavaScript client applications.
+- '<a href="https://github.com/Paymos-labs/paymos-oauth-client">@paymos/oauth-client</a>:
+  Zero-dependency TypeScript and Node.js OAuth 2.1 client with PKCE (S256),
+  RFC 9728/8414 discovery, RFC 7591 dynamic client registration, and RFC 8252
+  loopback callback (<a href="https://paymos.io/docs/mcp">docs</a>)'
 server_libraries:
 - "<a href=\"https://github.com/node-oauth/node-oauth2-server\">@node-oauth/oauth2-server</a>. Complete, compliant and well tested module for implementing an OAuth2 server in Node.js"
 - "<a href=\"https://github.com/panva/node-oidc-provider\">oidc-provider</a>. OpenID Certified\u2122 Provider implementation for Node.js"
