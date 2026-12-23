@@ -14,6 +14,7 @@ client_libraries:
   Connect Client Library for PHP/Zend Framework 2</a>
 - '<a href="https://github.com/chillerlan/php-oauth">chillerlan/php-oauth</a>: 
   a fully PSR-7/PSR-17/PSR-18 compatible OAuth1/OAuth2 client'
+- '<a href="https://www.udibo.com/docs/oauth2/php">udibo/oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 server_libraries:
 - <a href="https://github.com/bshaffer/oauth2-server-php">PHP OAuth2 Server</a> and
   <a href="https://github.com/bshaffer/oauth2-demo-php">Demo</a>
@@ -26,4 +27,5 @@ server_libraries:
 - <a href="https://www.drupal.org/project/simple_oauth">Simple OAuth (OAuth2) & OpenID Connect</a> for <a href="https://drupal.org">Drupal</a>
 - <a href="https://github.com/drahak/OAuth2">Nette OAuth2 provider</a> for <a href="https://nette.org">Nette
   framework</a> and <a href="https://github.com/drahak/Restful">Nette REST API bundle</a>
+- '<a href="https://www.udibo.com/docs/oauth2/php">udibo/oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 ...

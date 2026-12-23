@@ -3,6 +3,7 @@ name: Go
 client_libraries:
 - <a href="http://godoc.org/golang.org/x/oauth2">Go OAuth 2.0 Client</a>
 - '<a href="https://pkg.go.dev/github.com/AxisCommunications/go-dpop">go-dpop</a>: Golang DPoP client and server library'
+- '<a href="https://www.udibo.com/docs/oauth2/go">udibo/oauth2/go</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 server_libraries:
 - '<a href="https://github.com/ory/fosite">Fosite</a>: Extensible security first OAuth
   2.0 and OpenID Connect SDK for Go.'
@@ -16,4 +17,5 @@ server_libraries:
 - '<a href="https://github.com/AuthPlane/go-sdk">Authplane go-sdk</a>: JWT validation
   and OAuth 2.1 protocol primitives for Go resource servers, with net/http, MCP, and
   mark3labs/mcp-go adapters'
+- '<a href="https://www.udibo.com/docs/oauth2/go">udibo/oauth2/go</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 ...

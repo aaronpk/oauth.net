@@ -11,6 +11,7 @@ client_libraries:
 - <a href="https://github.com/authts/oidc-client-ts">oidc-client-ts</a>. Library to
   provide OpenID Connect and OAuth2 protocol support for client-side, browser-based
   JavaScript client applications.
+- '<a href="https://www.udibo.com/docs/oauth2/typescript">@udibo/oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 server_libraries:
 - "<a href=\"https://github.com/node-oauth/node-oauth2-server\">@node-oauth/oauth2-server</a>. Complete, compliant and well tested module for implementing an OAuth2 server in Node.js"
 - "<a href=\"https://github.com/panva/node-oidc-provider\">oidc-provider</a>. OpenID Certified\u2122 Provider implementation for Node.js"
@@ -25,4 +26,5 @@ server_libraries:
 - '<a href="https://github.com/jasonraimondi/ts-oauth2-server">@jmondi/oauth2-server</a>:
   Standards compliant OAuth 2.0 / OpenID Connect authorization server for Node.js
   and TypeScript, with JWT and PKCE support'
+- '<a href="https://www.udibo.com/docs/oauth2/typescript">@udibo/oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
 ...
