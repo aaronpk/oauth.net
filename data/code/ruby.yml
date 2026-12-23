@@ -4,12 +4,12 @@ client_libraries:
 - <a href="https://gitlab.com/ruby-oauth/oauth2">Oauth2 Ruby Gem - Wrapper for the OAuth 2.0 spec</a>
 - <a href="https://github.com/nov/rack-oauth2">Rack::OAuth2 - OAuth 2.0 Server & Client
   Library in Ruby.</a>
-- '<a href="https://www.udibo.com/docs/oauth2/ruby">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
+- '<a href="https://www.udibo.com/docs/oauth2/ruby">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect client library'
 server_libraries:
 - <a href="https://github.com/doorkeeper-gem/doorkeeper">Doorkeeper - OAuth 2 server
   for Ruby on Rails / Grape.</a>
 - <a href="https://github.com/nov/rack-oauth2">Rack::OAuth2 - OAuth 2.0 Server & Client
   Library in Ruby.</a>
 - <a href="https://gitlab.com/honeyryderchuck/rodauth-oauth">Rodauth OAuth - OAuth and OpenID provider toolkit.</a>
-- '<a href="https://www.udibo.com/docs/oauth2/ruby">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect library for building clients, protecting APIs and running an authorization server. MIT licensed.'
+- '<a href="https://www.udibo.com/docs/oauth2/ruby">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect library for authorization and resource servers'
 ...
