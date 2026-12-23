@@ -13,6 +13,7 @@ server_libraries:
 - <a href="https://github.com/aliev/aioauth">aioauth</a> Asynchronous OAuth 2.0 library
 - '<a href="https://github.com/AuthPlane/python-sdk">Authplane python-sdk</a>: Protect
   MCP servers and OAuth 2.1 resource servers, with MCP and FastMCP adapters'
+- '<a href="https://www.udibo.com/docs/oauth2/python">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect library for authorization and resource servers'
 client_libraries:
 - <a href="http://authomatic.github.io/authomatic/">Authomatic</a>
 - <a href="https://python-social-auth.readthedocs.io/en/latest/"> Python Social Auth</a>
@@ -23,4 +24,5 @@ client_libraries:
   OAuth library support for <a href="http://python-requests.org">Python Requests</a>.</a>
 - <a href="https://github.com/mozilla/mozilla-django-oidc">mozilla-django-oidc</a> is
   a lightweight Django authentication and access management library for integration with OpenID Connect enabled authentication services.
+- '<a href="https://www.udibo.com/docs/oauth2/python">udibo-oauth2</a>: OAuth 2.0 and OpenID Connect client library'
 ...
