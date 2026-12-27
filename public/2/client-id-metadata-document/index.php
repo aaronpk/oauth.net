@@ -117,6 +117,7 @@ require('../../../includes/_header.php');
       <li><a href="https://www.crunchbase.com/.well-known/oauth-authorization-server">Crunchbase</a></li>
       <li><a href="https://oauth.datocms.com/.well-known/oauth-authorization-server">DatoCMS</a></li>
       <li><a href="https://mcp.deliverect.com/.well-known/oauth-authorization-server">Deliverect</a></li>
+      <li><a href="https://signin.depot.dev/.well-known/oauth-authorization-server">Depot</a></li>
       <li><a href="https://api.descript.com/.well-known/oauth-authorization-server">Descript</a></li>
       <li><a href="https://api.devin.ai/.well-known/oauth-authorization-server">Devin</a></li>
       <li><a href="https://mcp.dodopayments.com/.well-known/oauth-authorization-server">Dodo Payments</a></li>
