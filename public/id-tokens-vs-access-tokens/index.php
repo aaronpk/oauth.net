@@ -34,7 +34,7 @@ require('../../includes/_header.php');
       <ul>
         <li><a href="https://www.oauth.com/oauth2-servers/openid-connect/id-tokens/">ID Tokens</a> (oauth.com)</li>
         <li><a href="https://auth0.com/blog/id-token-access-token-what-is-the-difference/">ID Token and Access Token: What Is the Difference?</a> (auth0.com)</li>
-        <li><a href="https://leastprivilege.com/2020/06/17/i-dont-like-identity-tokens/">I don’t like Identity Tokens</a> (leastprivilege.com)</li>
+        <li><a href="https://web.archive.org/web/20250509044352/https://leastprivilege.com/2020/06/17/i-dont-like-identity-tokens/">I don’t like Identity Tokens</a> (leastprivilege.com)</li>
       </ul>
     </p>
 

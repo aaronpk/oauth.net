@@ -63,7 +63,7 @@ you can read a detailed analysis here, and also see detailed mitigation informat
       <ul>
         <li><a href="http://www.symantec.com/connect/blogs/covert-redirect-flaw-oauth-not-next-heartbleed">Covert Redirect Flaw in OAuth is Not the Next Heartbleed</a> (symantec.com)</li>
         <li><a href="http://mashable.com/2014/05/02/oauth-openid-not-new-heartbleed/">Another Security Flaw Gets the Heartbleed Treatment, But Don't Believe the Hype</a> (mashable.com)</li>
-        <li><a href="http://www.zdnet.com/covert-redirect-mostly-hype-and-certainly-no-heartbleed-7000029039/">Covert Redirect mostly hype and certainly no Heartbleed</a> (zdnet.com)</li>
+        <li><a href="https://www.zdnet.com/article/covert-redirect-mostly-hype-and-certainly-no-heartbleed/">Covert Redirect mostly hype and certainly no Heartbleed</a> (zdnet.com)</li>
       </ul>
 
       <ul>

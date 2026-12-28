@@ -35,7 +35,7 @@ require('../../../../includes/_header.php');
   <h3>Migration: what to use instead</h3>
   <ul>
     <li><strong>First-party web or mobile app:</strong> <a href="/2/grant-types/authorization-code/">Authorization Code</a> + <a href="/2/pkce/">PKCE</a> with the system browser. The login UI lives at the authorization server, not in your app.</li>
-    <li><strong>First-party native app needing embedded login:</strong> Consider the <a href="https://www.ietf.org/archive/id/draft-ietf-oauth-first-party-apps.txt">First-Party Apps draft</a>, which describes a structured alternative.</li>
+    <li><strong>First-party native app needing embedded login:</strong> Consider the <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-first-party-apps/">First-Party Apps draft</a>, which describes a structured alternative.</li>
     <li><strong>Service-to-service (no user):</strong> <a href="/2/grant-types/client-credentials/">Client Credentials</a></li>
   </ul>
 

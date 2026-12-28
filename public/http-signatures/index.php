@@ -24,7 +24,7 @@ require('../../includes/_header.php');
 
     <p>HTTP Signatures is referenced by <a href="/fapi/">FAPI</a> as one method of signing HTTP messages.</p>
 
-    <p>Historical note: This draft is an evolution of the earlier individual draft "<a href="https://tools.ietf.org/id/draft-cavage-http-signatures-08.html">Signing HTTP Messages</a>" by Cavage. 
+    <p>Historical note: This draft is an evolution of the earlier individual draft "<a href="https://datatracker.ietf.org/doc/html/draft-cavage-http-signatures-08">Signing HTTP Messages</a>" by Cavage. 
       The Cavage draft was never adopted by a working group and expired in 2018. 
       For a brief period of time, some of this work had been picked up by the "<a href="https://github.com/w3c-dvcg">Digital Verification Community Group</a>" 
       and later moved into the "<a href="https://github.com/w3c-ccg">Credentials Community Group</a>" at the W3C. 
