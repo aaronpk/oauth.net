@@ -33,7 +33,7 @@ require('../../../includes/_header.php');
     <p>More resources
       <ul>
         <li><a href="https://www.oauth.com/oauth2-servers/definitions/">Terminology</a> (oauth.com)</li>
-        <li><a href="https://auth0.com/docs/applications/concepts/app-types-confidential-public">Confidential and Public Applications</a> (auth0.com)</li>
+        <li><a href="https://auth0.com/docs/get-started/applications/confidential-and-public-applications">Confidential and Public Applications</a> (auth0.com)</li>
       </ul>
     </p>
 
