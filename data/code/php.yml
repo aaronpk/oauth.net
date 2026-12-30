@@ -14,6 +14,7 @@ client_libraries:
   Connect Client Library for PHP/Zend Framework 2</a>
 - '<a href="https://github.com/chillerlan/php-oauth">chillerlan/php-oauth</a>: 
   a fully PSR-7/PSR-17/PSR-18 compatible OAuth1/OAuth2 client'
+- '<a href="https://github.com/sritterkh/php-openid/tree/main">sritterkh/oauth-client</a>: framework agnostic OAuth 2.x and OpenID Connect Client Libraries for PHP 8.4+, RFC9700 compliant (PKCE, PAR, JAR, DPoP, mTLS, FAPI 2.0), PSR-7/17/18 based, secure by default'
 server_libraries:
 - <a href="https://github.com/bshaffer/oauth2-server-php">PHP OAuth2 Server</a> and
   <a href="https://github.com/bshaffer/oauth2-demo-php">Demo</a>
