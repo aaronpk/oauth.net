@@ -224,6 +224,7 @@ require('../../../includes/_header.php');
       <li><a href="https://github.com/lobehub/lobehub/pull/22456">LobeHub</a> (<a href="https://app.lobehub.com/oauth/connector/client-metadata.json">↗</a>)</li>
       <li><a href="https://github.com/mastra-ai/mastra/blob/main/mastracode/sdk/src/mcp/config.ts">Mastra Code</a> (<a href="https://code.mastra.ai/.well-known/oauth-client/mastracode.json">↗</a>)</li>
       <li><a href="https://www.mcpjam.com/">MCPJam</a> (<a href="https://www.mcpjam.com/.well-known/oauth/client-metadata.json">↗</a>)</li>
+      <li><a href="https://nodecode.ai/">Nodecode</a> (<a href="https://nodecode.ai/oauth/client.json">↗</a>)</li>
       <li><a href="https://www.notion.com/help/connect-mcp-servers-to-your-notion-agent">Notion</a> (<a href="https://www.notion.so/oauth/mcp-client-metadata.json">↗</a>)</li>
       <li><a href="https://github.com/onyx-dot-app/onyx/blob/main/backend/onyx/server/features/mcp/client_metadata.py">Onyx</a> (<a href="https://cloud.onyx.app/api/mcp/oauth/client-metadata">↗</a>)</li>
       <li><a href="https://opencode.ai/docs/mcp-servers/">opencode</a> (<a href="https://opencode.ai/oauth/opencode/client.json">↗</a>)</li>
